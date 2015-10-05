@@ -10,7 +10,6 @@ I have the understanding that at birth we all start off at zero; then, over time
 
 *1. https://www.khanacademy.org/youcanlearnanything*
 
-*2. 
-https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve#t-8743*
+*2. https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve#t-8743*
 
 *3. http://ed.ted.com/on/UA77FlTc*
